@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Welcome App</title>
+    <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Welcome to Our Application</h1>
+      <p>This is a demonstration of a seemingly normal web application.</p>
+    </header>
+    <main>
+      <h2>Personalized Greeting</h2>
+      <p>Enter your name below to get a personalized greeting message.</p>
+      <form action="/greet" method="GET">
+        <label for="name">Your Name:</label><br />
+        <input
+          type="text"
+          id="name"
+          name="name"
+          size="50"
+          placeholder="e.g., Alice"
+        />
+        <br /><br />
+        <input type="submit" value="Get Greeting" />
+      </form>
+    </main>
+  </body>
+</html>

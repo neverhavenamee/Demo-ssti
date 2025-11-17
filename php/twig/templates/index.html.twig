@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Greeting Previewer</title>
+    <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+</head>
+<body>
+    <header>
+        <h1>Greeting Previewer</h1>
+        <p>Enter your name to see a preview of your personalized greeting.</p>
+    </header>
+    <main>
+        <form action="/preview" method="GET">
+            <label for="name">Your Name:</label><br>
+            <input type="text" id="name" name="name" size="50" placeholder="e.g., Bob">
+            <br><br>
+            <input type="submit" value="Preview Greeting">
+        </form>
+    </main>
+</body>
+</html>
